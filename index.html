@@ -33,6 +33,25 @@
   }
   *{box-sizing:border-box;margin:0;padding:0}
   html{scroll-behavior:smooth}
+  .topbar{background:var(--charcoal);color:#fff;text-align:center;padding:9px 16px;font-size:13.5px;font-weight:600;
+    display:flex;align-items:center;justify-content:center;gap:10px;flex-wrap:wrap}
+  .topbar .tstars{color:#f5c451;letter-spacing:1px}
+  .topbar a{color:#7ede9a;font-weight:800;text-decoration:none}
+  .topbar a:hover{text-decoration:underline}
+  .topbar .sep{opacity:.4}
+  @media(max-width:560px){.topbar .sep,.topbar .thide{display:none}}
+  .whyband{background:var(--charcoal);color:#fff}
+  .whyband .secHead h2{color:#fff}
+  .whyband .secHead p{color:#c1cdc4}
+  .whyGrid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}
+  @media(max-width:1000px){.whyGrid{grid-template-columns:1fr 1fr}}
+  @media(max-width:560px){.whyGrid{grid-template-columns:1fr}}
+  .whyCard{background:rgba(255,255,255,.05);border:1px solid rgba(63,164,91,.28);border-radius:16px;padding:26px;
+    transition:border-color .22s,transform .22s}
+  .whyCard:hover{border-color:var(--green);transform:translateY(-4px)}
+  .whyCard iconify-icon{font-size:30px;color:#7ede9a;display:block;margin-bottom:14px}
+  .whyCard h4{font-size:17px;color:#fff;margin-bottom:8px;font-family:'Fraunces',serif;font-weight:600}
+  .whyCard p{color:#a8b8ad;font-size:14px}
   body{font-family:'Inter',-apple-system,BlinkMacSystemFont,sans-serif;color:var(--ink);
     background:var(--bg);line-height:1.6;-webkit-font-smoothing:antialiased}
   h1,h2,h3{font-family:'Fraunces',Georgia,serif;font-weight:600;letter-spacing:-.015em}
@@ -218,11 +237,21 @@
 </head>
 <body>
 
+<div class="topbar">
+  <span class="tstars">&#9733;&#9733;&#9733;&#9733;&#9733;</span>
+  <span>Rated <b style="color:#fff">5.0</b> from <b style="color:#fff">49</b> reviews</span>
+  <span class="sep">&middot;</span>
+  <span class="thide">Free no-obligation quotes across Lanarkshire &amp; the Highlands</span>
+  <span class="sep">&middot;</span>
+  <a href="#quote">Get a quote</a>
+</div>
+
 <nav>
   <div class="navin">
     <a class="brand" href="#top"><b>AJM Cleaning Solutions</b><span>Lanarkshire &amp; Highlands</span></a>
     <div class="navlinks">
       <a href="#services">Services</a>
+      <a href="#why">Why Us</a>
       <a href="#areas">Areas</a>
       <a href="#reviews">Reviews</a>
       <a href="#faq">FAQ</a>
@@ -325,6 +354,38 @@
         <iconify-icon icon="ph:buildings-fill"></iconify-icon>
         <h3>Commercial</h3>
         <p>Forecourts, car parks and business frontages for commercial customers.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="why" class="whyband">
+  <div class="wrap">
+    <div class="secHead" data-reveal>
+      <div class="eyebrow" style="color:#7ede9a">Why AJM</div>
+      <h2>Why 49 people gave us five stars</h2>
+      <p>A two-man family business does the work itself, and it shows.</p>
+    </div>
+    <div class="whyGrid">
+      <div class="whyCard" data-reveal>
+        <iconify-icon icon="ph:hand-soap-fill"></iconify-icon>
+        <h4>Right method, right surface</h4>
+        <p>Soft wash at low pressure on render and roofs, higher pressure only where it can take it. Matching the two is the whole job.</p>
+      </div>
+      <div class="whyCard" data-reveal>
+        <iconify-icon icon="ph:users-three-fill"></iconify-icon>
+        <h4>Family run, no subbies</h4>
+        <p>The people who quote your job are the people who turn up and do it. Friendly and reliable is what the reviews keep saying.</p>
+      </div>
+      <div class="whyCard" data-reveal>
+        <iconify-icon icon="ph:image-fill"></iconify-icon>
+        <h4>A price from a photo</h4>
+        <p>Send a picture of what needs cleaning and we can often quote without even needing to visit first.</p>
+      </div>
+      <div class="whyCard" data-reveal>
+        <iconify-icon icon="ph:broom-fill"></iconify-icon>
+        <h4>Left tidy, every time</h4>
+        <p>We clean up after ourselves and leave the place better than we found it. It's the difference our customers mention most.</p>
       </div>
     </div>
   </div>
